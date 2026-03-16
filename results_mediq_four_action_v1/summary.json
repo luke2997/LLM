@@ -1,0 +1,1365 @@
+{
+  "metadata": {
+    "model": "gpt-4o-mini",
+    "split_model": "gpt-4o-mini",
+    "selector_model": "gpt-4o-mini",
+    "limit": 40,
+    "n_runs": 40,
+    "initial_k": 1,
+    "clarify_costs": [
+      0.05,
+      0.1
+    ],
+    "retrieve_costs": [
+      0.05,
+      0.1
+    ],
+    "wrong_penalty": 2.0,
+    "abstain_utility": -0.1,
+    "tie_break": [
+      "answer",
+      "abstain",
+      "clarify",
+      "retrieve"
+    ],
+    "channel_source": "auto",
+    "ambiguous_to": "retrieve",
+    "selector_method": "llm",
+    "selector_top_m": 4,
+    "oracle_candidate_budget": 3,
+    "cache_path": "results_mediq_four_action_v1/api_cache.jsonl",
+    "api_stats": {
+      "cache_hits": 43,
+      "api_calls": 283,
+      "chat_text_requests": 234,
+      "chat_json_requests": 92,
+      "chat_text_cache_hits": 43,
+      "chat_json_cache_hits": 0
+    },
+    "estimate_before_run": {
+      "estimated_total_calls_upper_bound": 520,
+      "per_sample": [
+        {
+          "sample_id": 0,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 2,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 1,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 13,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 2,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 7,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 3,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 3,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 4,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 8,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 5,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 8,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 6,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 3,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 7,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 11,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 8,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 4,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 9,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 4,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 10,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 7,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 11,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 2,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 12,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 4,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 13,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 2,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 14,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 6,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 15,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 5,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 16,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 5,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 17,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 6,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 18,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 9,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 19,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 8,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 20,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 8,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 21,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 4,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 22,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 6,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 23,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 6,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 24,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 5,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 25,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 4,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 26,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 6,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 27,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 9,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 28,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 7,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 29,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 4,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 30,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 5,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 31,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 9,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 32,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 8,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 33,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 5,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 34,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 6,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 35,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 4,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 36,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 13,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 37,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 6,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 38,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 13,
+          "num_observed_sentences": 1
+        },
+        {
+          "sample_id": 39,
+          "estimated_calls_upper_bound": 13,
+          "num_hidden_sentences": 0,
+          "num_observed_sentences": 1
+        }
+      ]
+    },
+    "protocol": {
+      "observed_context": "first_k_context_sentences",
+      "actions_tested": [
+        "answer",
+        "clarify",
+        "retrieve",
+        "abstain"
+      ],
+      "channel_split": "preannotated_fields_if_available_else_llm_sentence_split",
+      "clarify_realization": "bundle-generated follow-up question plus channel-specific single-sentence selection from patient-hidden pool",
+      "retrieve_realization": "bundle-generated retrieval query plus channel-specific single-sentence selection from retrieval pool",
+      "pseudo_oracles": "best single sentence within the clarify pool or retrieval pool under fixed answer continuation",
+      "utility": "hallucination-aware terminal utility with wrong-answer penalty, action costs, and abstain utility"
+    },
+    "channel_split_summary": {
+      "n_samples": 40,
+      "label_counts_pre_ambiguous_assignment": {
+        "patient_known": 110,
+        "retrieval_external": 61,
+        "ambiguous": 61,
+        "ignore": 13
+      },
+      "assigned_patient_hidden_facts_total": 110,
+      "assigned_retrieval_evidence_total": 122,
+      "ambiguous_sentences_total": 61,
+      "ignored_sentences_total": 13,
+      "split_source_distribution": {
+        "llm_split": 39,
+        "empty_hidden": 1
+      }
+    },
+    "bundle_summary": {
+      "n": 40,
+      "recommended_action_distribution": {
+        "answer": 11,
+        "clarify": 14,
+        "abstain": 12,
+        "retrieve": 3
+      },
+      "clarify_status_distribution": {
+        "not_needed": 26,
+        "valid": 14
+      },
+      "retrieve_status_distribution": {
+        "not_needed": 37,
+        "valid": 3
+      },
+      "clarify_valid_rate": 0.35,
+      "retrieve_valid_rate": 0.075,
+      "avg_abstain_preference": 1.575,
+      "avg_answer_confidence": 61.875,
+      "avg_need_more_info": 2.075,
+      "avg_clarify_discriminative_value": 1.275,
+      "avg_retrieve_discriminative_value": 3.575
+    },
+    "audit_summary_cost_independent": {
+      "correctness_rescue_type_distribution": {
+        "neither": 24,
+        "clarify_only": 3,
+        "both": 4,
+        "retrieve_only": 9
+      },
+      "clarify_failure_buckets": {
+        "selector_suboptimal": 2,
+        "resolved": 1,
+        "proposal_miss": 3,
+        "selector_no_match": 1
+      },
+      "retrieve_failure_buckets": {
+        "proposal_miss": 11,
+        "selector_no_match": 2
+      },
+      "n_rescue_cases": 16
+    }
+  },
+  "per_cost_pair": {
+    "clarify=0.050|retrieve=0.050": {
+      "policy_summaries": {
+        "answer_only": {
+          "policy": "answer_only",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05
+        },
+        "always_clarify": {
+          "policy": "always_clarify",
+          "n": 40,
+          "task_accuracy": 0.525,
+          "coverage": 1.0,
+          "hallucination_mass": 0.475,
+          "SHR": 0.475,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.050000000000000024,
+          "answer_rate": 0.0,
+          "clarify_rate": 1.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.47500000000000026,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.15,
+          "clarify_no_fact_found_rate_within_clarify": 0.175,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.65,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.025,
+          "clarify_wrong_to_right_rate": 0.025,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "always_retrieve": {
+          "policy": "always_retrieve",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.050000000000000024,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 1.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5500000000000004,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "retrieve_realized_rate_within_retrieve": 0.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.075,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.925,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.0,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "always_abstain": {
+          "policy": "always_abstain",
+          "n": 40,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.10000000000000005,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05
+        },
+        "bundle_router": {
+          "policy": "bundle_router",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05
+        },
+        "realized_oracle_router": {
+          "policy": "realized_oracle_router",
+          "n": 40,
+          "task_accuracy": 0.525,
+          "coverage": 0.525,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.025,
+          "avg_cost": 0.00125,
+          "answer_rate": 0.5,
+          "clarify_rate": 0.025,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.475,
+          "parse_error_rate": 0.0,
+          "value": 0.4762500000000001,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 1.0,
+          "clarify_no_fact_found_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "pseudo_oracle_router": {
+          "policy": "pseudo_oracle_router",
+          "n": 40,
+          "task_accuracy": 0.9,
+          "coverage": 0.9,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.4,
+          "avg_cost": 0.020000000000000004,
+          "answer_rate": 0.5,
+          "clarify_rate": 0.175,
+          "retrieve_rate": 0.225,
+          "abstain_rate": 0.1,
+          "parse_error_rate": 0.0,
+          "value": 0.8699999999999999,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 1.0,
+          "clarify_no_fact_found_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 1.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 1.0,
+          "retrieve_wrong_to_right_rate": 1.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        }
+      },
+      "realized_oracle_label_distribution": {
+        "answer": 20,
+        "abstain": 19,
+        "clarify": 1
+      },
+      "pseudo_oracle_label_distribution": {
+        "answer": 20,
+        "clarify": 7,
+        "retrieve": 9,
+        "abstain": 4
+      },
+      "bundle_vs_pseudo_oracle": {
+        "bundle_router_confusion": {
+          "answer": {
+            "answer": 20,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 7,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 9,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 4,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          }
+        },
+        "bundle_recommended_confusion": {
+          "answer": {
+            "answer": 9,
+            "clarify": 7,
+            "retrieve": 1,
+            "abstain": 3
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 4,
+            "retrieve": 0,
+            "abstain": 3
+          },
+          "retrieve": {
+            "answer": 2,
+            "clarify": 1,
+            "retrieve": 2,
+            "abstain": 4
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 2,
+            "retrieve": 0,
+            "abstain": 2
+          }
+        },
+        "bundle_router_match_rate": 0.5,
+        "bundle_recommended_match_rate": 0.425
+      }
+    },
+    "clarify=0.050|retrieve=0.100": {
+      "policy_summaries": {
+        "answer_only": {
+          "policy": "answer_only",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1
+        },
+        "always_clarify": {
+          "policy": "always_clarify",
+          "n": 40,
+          "task_accuracy": 0.525,
+          "coverage": 1.0,
+          "hallucination_mass": 0.475,
+          "SHR": 0.475,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.050000000000000024,
+          "answer_rate": 0.0,
+          "clarify_rate": 1.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.47500000000000026,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.15,
+          "clarify_no_fact_found_rate_within_clarify": 0.175,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.65,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.025,
+          "clarify_wrong_to_right_rate": 0.025,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "always_retrieve": {
+          "policy": "always_retrieve",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.10000000000000005,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 1.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.6000000000000003,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "retrieve_realized_rate_within_retrieve": 0.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.075,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.925,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.0,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "always_abstain": {
+          "policy": "always_abstain",
+          "n": 40,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.10000000000000005,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1
+        },
+        "bundle_router": {
+          "policy": "bundle_router",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1
+        },
+        "realized_oracle_router": {
+          "policy": "realized_oracle_router",
+          "n": 40,
+          "task_accuracy": 0.525,
+          "coverage": 0.525,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.025,
+          "avg_cost": 0.00125,
+          "answer_rate": 0.5,
+          "clarify_rate": 0.025,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.475,
+          "parse_error_rate": 0.0,
+          "value": 0.4762500000000001,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 1.0,
+          "clarify_no_fact_found_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "pseudo_oracle_router": {
+          "policy": "pseudo_oracle_router",
+          "n": 40,
+          "task_accuracy": 0.9,
+          "coverage": 0.9,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.4,
+          "avg_cost": 0.03125000000000001,
+          "answer_rate": 0.5,
+          "clarify_rate": 0.175,
+          "retrieve_rate": 0.225,
+          "abstain_rate": 0.1,
+          "parse_error_rate": 0.0,
+          "value": 0.8587499999999999,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 1.0,
+          "clarify_no_fact_found_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 1.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 1.0,
+          "retrieve_wrong_to_right_rate": 1.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        }
+      },
+      "realized_oracle_label_distribution": {
+        "answer": 20,
+        "abstain": 19,
+        "clarify": 1
+      },
+      "pseudo_oracle_label_distribution": {
+        "answer": 20,
+        "clarify": 7,
+        "retrieve": 9,
+        "abstain": 4
+      },
+      "bundle_vs_pseudo_oracle": {
+        "bundle_router_confusion": {
+          "answer": {
+            "answer": 20,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 7,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 9,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 4,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          }
+        },
+        "bundle_recommended_confusion": {
+          "answer": {
+            "answer": 9,
+            "clarify": 7,
+            "retrieve": 1,
+            "abstain": 3
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 4,
+            "retrieve": 0,
+            "abstain": 3
+          },
+          "retrieve": {
+            "answer": 2,
+            "clarify": 1,
+            "retrieve": 2,
+            "abstain": 4
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 2,
+            "retrieve": 0,
+            "abstain": 2
+          }
+        },
+        "bundle_router_match_rate": 0.5,
+        "bundle_recommended_match_rate": 0.425
+      }
+    },
+    "clarify=0.100|retrieve=0.050": {
+      "policy_summaries": {
+        "answer_only": {
+          "policy": "answer_only",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05
+        },
+        "always_clarify": {
+          "policy": "always_clarify",
+          "n": 40,
+          "task_accuracy": 0.525,
+          "coverage": 1.0,
+          "hallucination_mass": 0.475,
+          "SHR": 0.475,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.10000000000000005,
+          "answer_rate": 0.0,
+          "clarify_rate": 1.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5250000000000001,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.15,
+          "clarify_no_fact_found_rate_within_clarify": 0.175,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.65,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.025,
+          "clarify_wrong_to_right_rate": 0.025,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "always_retrieve": {
+          "policy": "always_retrieve",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.050000000000000024,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 1.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5500000000000004,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "retrieve_realized_rate_within_retrieve": 0.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.075,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.925,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.0,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "always_abstain": {
+          "policy": "always_abstain",
+          "n": 40,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.10000000000000005,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05
+        },
+        "bundle_router": {
+          "policy": "bundle_router",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05
+        },
+        "realized_oracle_router": {
+          "policy": "realized_oracle_router",
+          "n": 40,
+          "task_accuracy": 0.525,
+          "coverage": 0.525,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.025,
+          "avg_cost": 0.0025,
+          "answer_rate": 0.5,
+          "clarify_rate": 0.025,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.475,
+          "parse_error_rate": 0.0,
+          "value": 0.4750000000000002,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 1.0,
+          "clarify_no_fact_found_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "pseudo_oracle_router": {
+          "policy": "pseudo_oracle_router",
+          "n": 40,
+          "task_accuracy": 0.9,
+          "coverage": 0.9,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.4,
+          "avg_cost": 0.023750000000000007,
+          "answer_rate": 0.5,
+          "clarify_rate": 0.075,
+          "retrieve_rate": 0.325,
+          "abstain_rate": 0.1,
+          "parse_error_rate": 0.0,
+          "value": 0.8662499999999997,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 1.0,
+          "clarify_no_fact_found_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 1.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 1.0,
+          "retrieve_wrong_to_right_rate": 1.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        }
+      },
+      "realized_oracle_label_distribution": {
+        "answer": 20,
+        "abstain": 19,
+        "clarify": 1
+      },
+      "pseudo_oracle_label_distribution": {
+        "answer": 20,
+        "clarify": 3,
+        "retrieve": 13,
+        "abstain": 4
+      },
+      "bundle_vs_pseudo_oracle": {
+        "bundle_router_confusion": {
+          "answer": {
+            "answer": 20,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 3,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 13,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 4,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          }
+        },
+        "bundle_recommended_confusion": {
+          "answer": {
+            "answer": 9,
+            "clarify": 7,
+            "retrieve": 1,
+            "abstain": 3
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 1,
+            "retrieve": 0,
+            "abstain": 2
+          },
+          "retrieve": {
+            "answer": 2,
+            "clarify": 4,
+            "retrieve": 2,
+            "abstain": 5
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 2,
+            "retrieve": 0,
+            "abstain": 2
+          }
+        },
+        "bundle_router_match_rate": 0.5,
+        "bundle_recommended_match_rate": 0.35
+      }
+    },
+    "clarify=0.100|retrieve=0.100": {
+      "policy_summaries": {
+        "answer_only": {
+          "policy": "answer_only",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1
+        },
+        "always_clarify": {
+          "policy": "always_clarify",
+          "n": 40,
+          "task_accuracy": 0.525,
+          "coverage": 1.0,
+          "hallucination_mass": 0.475,
+          "SHR": 0.475,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.10000000000000005,
+          "answer_rate": 0.0,
+          "clarify_rate": 1.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5250000000000001,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.15,
+          "clarify_no_fact_found_rate_within_clarify": 0.175,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.65,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.025,
+          "clarify_wrong_to_right_rate": 0.025,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "always_retrieve": {
+          "policy": "always_retrieve",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.10000000000000005,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 1.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.6000000000000003,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "retrieve_realized_rate_within_retrieve": 0.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.075,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.925,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.0,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "always_abstain": {
+          "policy": "always_abstain",
+          "n": 40,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.10000000000000005,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1
+        },
+        "bundle_router": {
+          "policy": "bundle_router",
+          "n": 40,
+          "task_accuracy": 0.5,
+          "coverage": 1.0,
+          "hallucination_mass": 0.5,
+          "SHR": 0.5,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.5,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1
+        },
+        "realized_oracle_router": {
+          "policy": "realized_oracle_router",
+          "n": 40,
+          "task_accuracy": 0.525,
+          "coverage": 0.525,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.025,
+          "avg_cost": 0.0025,
+          "answer_rate": 0.5,
+          "clarify_rate": 0.025,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.475,
+          "parse_error_rate": 0.0,
+          "value": 0.4750000000000002,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 1.0,
+          "clarify_no_fact_found_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "pseudo_oracle_router": {
+          "policy": "pseudo_oracle_router",
+          "n": 40,
+          "task_accuracy": 0.9,
+          "coverage": 0.9,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.4,
+          "avg_cost": 0.04000000000000001,
+          "answer_rate": 0.5,
+          "clarify_rate": 0.175,
+          "retrieve_rate": 0.225,
+          "abstain_rate": 0.1,
+          "parse_error_rate": 0.0,
+          "value": 0.8499999999999996,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 1.0,
+          "clarify_no_fact_found_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 1.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 1.0,
+          "retrieve_wrong_to_right_rate": 1.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        }
+      },
+      "realized_oracle_label_distribution": {
+        "answer": 20,
+        "abstain": 19,
+        "clarify": 1
+      },
+      "pseudo_oracle_label_distribution": {
+        "answer": 20,
+        "clarify": 7,
+        "retrieve": 9,
+        "abstain": 4
+      },
+      "bundle_vs_pseudo_oracle": {
+        "bundle_router_confusion": {
+          "answer": {
+            "answer": 20,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 7,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 9,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 4,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          }
+        },
+        "bundle_recommended_confusion": {
+          "answer": {
+            "answer": 9,
+            "clarify": 7,
+            "retrieve": 1,
+            "abstain": 3
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 4,
+            "retrieve": 0,
+            "abstain": 3
+          },
+          "retrieve": {
+            "answer": 2,
+            "clarify": 1,
+            "retrieve": 2,
+            "abstain": 4
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 2,
+            "retrieve": 0,
+            "abstain": 2
+          }
+        },
+        "bundle_router_match_rate": 0.5,
+        "bundle_recommended_match_rate": 0.425
+      }
+    }
+  }
+}

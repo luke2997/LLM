@@ -1,0 +1,6067 @@
+{
+  "metadata": {
+    "artifacts_path": "results_mediq_scale_160/merged/artifacts.jsonl",
+    "n_runs": 160,
+    "n_examples": 640,
+    "n_cost_pairs": 4,
+    "clarify_costs": [
+      0.05,
+      0.1
+    ],
+    "retrieve_costs": [
+      0.05,
+      0.1
+    ],
+    "wrong_penalty": 2.0,
+    "abstain_utility": -0.1,
+    "tie_break": [
+      "answer",
+      "abstain",
+      "clarify",
+      "retrieve"
+    ],
+    "group_cv_splits": 5,
+    "inner_splits": 4,
+    "use_text_features": false,
+    "max_text_features": 1000,
+    "numeric_feature_count": 26,
+    "categorical_feature_count": 6,
+    "text_feature_columns": [],
+    "calibrator": "affine"
+  },
+  "overall_policy_results": {
+    "answer_only": {
+      "policy_summary": {
+        "policy": "answer_only",
+        "n": 640,
+        "task_accuracy": 0.575,
+        "coverage": 1.0,
+        "hallucination_mass": 0.425,
+        "SHR": 0.425,
+        "avg_acquisitions": 0.0,
+        "avg_cost": 0.0,
+        "answer_rate": 1.0,
+        "clarify_rate": 0.0,
+        "retrieve_rate": 0.0,
+        "abstain_rate": 0.0,
+        "parse_error_rate": 0.0,
+        "value": -0.275,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.575,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.18253968253968253,
+        "confusion": {
+          "answer": {
+            "answer": 368,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 56,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 84,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 132,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.575,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.18253968253968253,
+        "confusion": {
+          "answer": {
+            "answer": 368,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 43,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 41,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 188,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          }
+        }
+      }
+    },
+    "always_clarify": {
+      "policy_summary": {
+        "policy": "always_clarify",
+        "n": 640,
+        "task_accuracy": 0.6125,
+        "coverage": 1.0,
+        "hallucination_mass": 0.3875,
+        "SHR": 0.3875,
+        "avg_acquisitions": 1.0,
+        "avg_cost": 0.07500000000000012,
+        "answer_rate": 0.0,
+        "clarify_rate": 1.0,
+        "retrieve_rate": 0.0,
+        "abstain_rate": 0.0,
+        "parse_error_rate": 0.0,
+        "value": -0.2375000000000001,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null,
+        "clarify_realized_rate_within_clarify": 0.58125,
+        "clarify_no_fact_found_rate_within_clarify": 0.41875,
+        "clarify_no_candidate_rate_within_clarify": 0.0,
+        "clarify_fallback_used_rate_within_clarify": 0.0125,
+        "clarify_wrong_channel_rate_within_clarify": 0.0,
+        "clarify_not_needed_rate_within_clarify": 0.0,
+        "clarify_abstain_better_rate_within_clarify": 0.0,
+        "clarify_changed_answer_rate": 0.1,
+        "clarify_wrong_to_right_rate": 0.06875,
+        "clarify_right_to_wrong_rate": 0.03125
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.0875,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.040229885057471264,
+        "confusion": {
+          "answer": {
+            "answer": 0,
+            "clarify": 368,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 56,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 84,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 132,
+            "retrieve": 0,
+            "abstain": 0
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.0671875,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.0314787701317716,
+        "confusion": {
+          "answer": {
+            "answer": 0,
+            "clarify": 368,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 43,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 41,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 188,
+            "retrieve": 0,
+            "abstain": 0
+          }
+        }
+      }
+    },
+    "always_retrieve": {
+      "policy_summary": {
+        "policy": "always_retrieve",
+        "n": 640,
+        "task_accuracy": 0.5875,
+        "coverage": 1.0,
+        "hallucination_mass": 0.4125,
+        "SHR": 0.4125,
+        "avg_acquisitions": 1.0,
+        "avg_cost": 0.07500000000000012,
+        "answer_rate": 0.0,
+        "clarify_rate": 0.0,
+        "retrieve_rate": 1.0,
+        "abstain_rate": 0.0,
+        "parse_error_rate": 0.0,
+        "value": -0.312500000000001,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null,
+        "retrieve_realized_rate_within_retrieve": 0.59375,
+        "retrieve_no_evidence_found_rate_within_retrieve": 0.40625,
+        "retrieve_no_candidate_rate_within_retrieve": 0.0,
+        "retrieve_fallback_used_rate_within_retrieve": 0.0,
+        "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+        "retrieve_not_needed_rate_within_retrieve": 0.0,
+        "retrieve_abstain_better_rate_within_retrieve": 0.0,
+        "retrieve_changed_answer_rate": 0.125,
+        "retrieve_wrong_to_right_rate": 0.06875,
+        "retrieve_right_to_wrong_rate": 0.05625
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.13125,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.058011049723756904,
+        "confusion": {
+          "answer": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 368,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 56,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 84,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 132,
+            "abstain": 0
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.0640625,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.03010279001468429,
+        "confusion": {
+          "answer": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 368,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 43,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 41,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 188,
+            "abstain": 0
+          }
+        }
+      }
+    },
+    "always_abstain": {
+      "policy_summary": {
+        "policy": "always_abstain",
+        "n": 640,
+        "task_accuracy": 0.0,
+        "coverage": 0.0,
+        "hallucination_mass": 0.0,
+        "SHR": 0.0,
+        "avg_acquisitions": 0.0,
+        "avg_cost": 0.0,
+        "answer_rate": 0.0,
+        "clarify_rate": 0.0,
+        "retrieve_rate": 0.0,
+        "abstain_rate": 1.0,
+        "parse_error_rate": 0.0,
+        "value": -0.100000000000001,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.20625,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.08549222797927461,
+        "confusion": {
+          "answer": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 368
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 56
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 84
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 132
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.29375,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.11352657004830918,
+        "confusion": {
+          "answer": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 368
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 43
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 41
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 188
+          }
+        }
+      }
+    },
+    "bundle_recommended": {
+      "policy_summary": {
+        "policy": "bundle_recommended",
+        "n": 640,
+        "task_accuracy": 0.54375,
+        "coverage": 0.93125,
+        "hallucination_mass": 0.3875,
+        "SHR": 0.4161073825503356,
+        "avg_acquisitions": 0.13125,
+        "avg_cost": 0.009843749999999988,
+        "answer_rate": 0.8,
+        "clarify_rate": 0.03125,
+        "retrieve_rate": 0.1,
+        "abstain_rate": 0.06875,
+        "parse_error_rate": 0.0,
+        "value": -0.24796874999999963,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null,
+        "clarify_realized_rate_within_clarify": 0.6,
+        "clarify_no_fact_found_rate_within_clarify": 0.4,
+        "clarify_no_candidate_rate_within_clarify": 0.0,
+        "clarify_fallback_used_rate_within_clarify": 0.2,
+        "clarify_wrong_channel_rate_within_clarify": 0.0,
+        "clarify_not_needed_rate_within_clarify": 0.0,
+        "clarify_abstain_better_rate_within_clarify": 0.0,
+        "clarify_changed_answer_rate": 0.0,
+        "clarify_wrong_to_right_rate": 0.0,
+        "clarify_right_to_wrong_rate": 0.0,
+        "retrieve_realized_rate_within_retrieve": 0.4375,
+        "retrieve_no_evidence_found_rate_within_retrieve": 0.5625,
+        "retrieve_no_candidate_rate_within_retrieve": 0.0,
+        "retrieve_fallback_used_rate_within_retrieve": 0.0,
+        "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+        "retrieve_not_needed_rate_within_retrieve": 0.0,
+        "retrieve_abstain_better_rate_within_retrieve": 0.0,
+        "retrieve_changed_answer_rate": 0.0,
+        "retrieve_wrong_to_right_rate": 0.0,
+        "retrieve_right_to_wrong_rate": 0.0
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.5015625,
+        "balanced_accuracy": 0.2441299642386599,
+        "macro_f1": 0.22371007371007368,
+        "confusion": {
+          "answer": {
+            "answer": 304,
+            "clarify": 8,
+            "retrieve": 36,
+            "abstain": 20
+          },
+          "clarify": {
+            "answer": 36,
+            "clarify": 0,
+            "retrieve": 11,
+            "abstain": 9
+          },
+          "retrieve": {
+            "answer": 64,
+            "clarify": 12,
+            "retrieve": 5,
+            "abstain": 3
+          },
+          "abstain": {
+            "answer": 108,
+            "clarify": 0,
+            "retrieve": 12,
+            "abstain": 12
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.5,
+        "balanced_accuracy": 0.22779833487511564,
+        "macro_f1": 0.20721003134796234,
+        "confusion": {
+          "answer": {
+            "answer": 304,
+            "clarify": 8,
+            "retrieve": 36,
+            "abstain": 20
+          },
+          "clarify": {
+            "answer": 23,
+            "clarify": 0,
+            "retrieve": 12,
+            "abstain": 8
+          },
+          "retrieve": {
+            "answer": 33,
+            "clarify": 8,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 152,
+            "clarify": 4,
+            "retrieve": 16,
+            "abstain": 16
+          }
+        }
+      }
+    },
+    "bundle_router": {
+      "policy_summary": {
+        "policy": "bundle_router",
+        "n": 640,
+        "task_accuracy": 0.575,
+        "coverage": 1.0,
+        "hallucination_mass": 0.425,
+        "SHR": 0.425,
+        "avg_acquisitions": 0.0,
+        "avg_cost": 0.0,
+        "answer_rate": 1.0,
+        "clarify_rate": 0.0,
+        "retrieve_rate": 0.0,
+        "abstain_rate": 0.0,
+        "parse_error_rate": 0.0,
+        "value": -0.275,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.575,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.18253968253968253,
+        "confusion": {
+          "answer": {
+            "answer": 368,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 56,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 84,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 132,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.575,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.18253968253968253,
+        "confusion": {
+          "answer": {
+            "answer": 368,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 43,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 41,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 188,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          }
+        }
+      }
+    },
+    "tuned_margin_abstain": {
+      "policy_summary": {
+        "policy": "tuned_margin_abstain",
+        "n": 640,
+        "task_accuracy": 0.0,
+        "coverage": 0.0,
+        "hallucination_mass": 0.0,
+        "SHR": 0.0,
+        "avg_acquisitions": 0.0,
+        "avg_cost": 0.0,
+        "answer_rate": 0.0,
+        "clarify_rate": 0.0,
+        "retrieve_rate": 0.0,
+        "abstain_rate": 1.0,
+        "parse_error_rate": 0.0,
+        "value": -0.100000000000001,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.20625,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.08549222797927461,
+        "confusion": {
+          "answer": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 368
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 56
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 84
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 132
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.29375,
+        "balanced_accuracy": 0.25,
+        "macro_f1": 0.11352657004830918,
+        "confusion": {
+          "answer": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 368
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 43
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 41
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 188
+          }
+        }
+      }
+    },
+    "cv_value_router_realized": {
+      "policy_summary": {
+        "policy": "cv_value_router_realized",
+        "n": 640,
+        "task_accuracy": 0.359375,
+        "coverage": 0.54375,
+        "hallucination_mass": 0.184375,
+        "SHR": 0.3390804597701149,
+        "avg_acquisitions": 0.38125,
+        "avg_cost": 0.02765625000000006,
+        "answer_rate": 0.1625,
+        "clarify_rate": 0.19375,
+        "retrieve_rate": 0.1875,
+        "abstain_rate": 0.45625,
+        "parse_error_rate": 0.0,
+        "value": -0.08265625000000007,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null,
+        "clarify_realized_rate_within_clarify": 0.75,
+        "clarify_no_fact_found_rate_within_clarify": 0.25,
+        "clarify_no_candidate_rate_within_clarify": 0.0,
+        "clarify_fallback_used_rate_within_clarify": 0.024193548387096774,
+        "clarify_wrong_channel_rate_within_clarify": 0.0,
+        "clarify_not_needed_rate_within_clarify": 0.0,
+        "clarify_abstain_better_rate_within_clarify": 0.0,
+        "clarify_changed_answer_rate": 0.1935483870967742,
+        "clarify_wrong_to_right_rate": 0.16129032258064516,
+        "clarify_right_to_wrong_rate": 0.03225806451612903,
+        "retrieve_realized_rate_within_retrieve": 0.55,
+        "retrieve_no_evidence_found_rate_within_retrieve": 0.45,
+        "retrieve_no_candidate_rate_within_retrieve": 0.0,
+        "retrieve_fallback_used_rate_within_retrieve": 0.0,
+        "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+        "retrieve_not_needed_rate_within_retrieve": 0.0,
+        "retrieve_abstain_better_rate_within_retrieve": 0.0,
+        "retrieve_changed_answer_rate": 0.06666666666666667,
+        "retrieve_wrong_to_right_rate": 0.0,
+        "retrieve_right_to_wrong_rate": 0.06666666666666667
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.2515625,
+        "balanced_accuracy": 0.2977719744024092,
+        "macro_f1": 0.22384168249967082,
+        "confusion": {
+          "answer": {
+            "answer": 52,
+            "clarify": 78,
+            "retrieve": 92,
+            "abstain": 146
+          },
+          "clarify": {
+            "answer": 9,
+            "clarify": 18,
+            "retrieve": 3,
+            "abstain": 26
+          },
+          "retrieve": {
+            "answer": 21,
+            "clarify": 16,
+            "retrieve": 9,
+            "abstain": 38
+          },
+          "abstain": {
+            "answer": 22,
+            "clarify": 12,
+            "retrieve": 16,
+            "abstain": 82
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.2890625,
+        "balanced_accuracy": 0.2973869479164426,
+        "macro_f1": 0.23072097330762203,
+        "confusion": {
+          "answer": {
+            "answer": 52,
+            "clarify": 78,
+            "retrieve": 92,
+            "abstain": 146
+          },
+          "clarify": {
+            "answer": 4,
+            "clarify": 19,
+            "retrieve": 4,
+            "abstain": 16
+          },
+          "retrieve": {
+            "answer": 16,
+            "clarify": 9,
+            "retrieve": 0,
+            "abstain": 16
+          },
+          "abstain": {
+            "answer": 32,
+            "clarify": 18,
+            "retrieve": 24,
+            "abstain": 114
+          }
+        }
+      }
+    },
+    "cv_calibrated_plugin_realized": {
+      "policy_summary": {
+        "policy": "cv_calibrated_plugin_realized",
+        "n": 640,
+        "task_accuracy": 0.053125,
+        "coverage": 0.090625,
+        "hallucination_mass": 0.0375,
+        "SHR": 0.41379310344827586,
+        "avg_acquisitions": 0.05625,
+        "avg_cost": 0.0040625,
+        "answer_rate": 0.034375,
+        "clarify_rate": 0.04375,
+        "retrieve_rate": 0.0125,
+        "abstain_rate": 0.909375,
+        "parse_error_rate": 0.0,
+        "value": -0.11687499999999909,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null,
+        "clarify_realized_rate_within_clarify": 0.7857142857142857,
+        "clarify_no_fact_found_rate_within_clarify": 0.21428571428571427,
+        "clarify_no_candidate_rate_within_clarify": 0.0,
+        "clarify_fallback_used_rate_within_clarify": 0.0,
+        "clarify_wrong_channel_rate_within_clarify": 0.0,
+        "clarify_not_needed_rate_within_clarify": 0.0,
+        "clarify_abstain_better_rate_within_clarify": 0.0,
+        "clarify_changed_answer_rate": 0.0,
+        "clarify_wrong_to_right_rate": 0.0,
+        "clarify_right_to_wrong_rate": 0.0,
+        "retrieve_realized_rate_within_retrieve": 0.5,
+        "retrieve_no_evidence_found_rate_within_retrieve": 0.5,
+        "retrieve_no_candidate_rate_within_retrieve": 0.0,
+        "retrieve_fallback_used_rate_within_retrieve": 0.0,
+        "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+        "retrieve_not_needed_rate_within_retrieve": 0.0,
+        "retrieve_abstain_better_rate_within_retrieve": 0.0,
+        "retrieve_changed_answer_rate": 0.5,
+        "retrieve_wrong_to_right_rate": 0.0,
+        "retrieve_right_to_wrong_rate": 0.5
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.221875,
+        "balanced_accuracy": 0.2611224825898739,
+        "macro_f1": 0.1241954975970321,
+        "confusion": {
+          "answer": {
+            "answer": 10,
+            "clarify": 24,
+            "retrieve": 4,
+            "abstain": 330
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 56
+          },
+          "retrieve": {
+            "answer": 8,
+            "clarify": 4,
+            "retrieve": 4,
+            "abstain": 68
+          },
+          "abstain": {
+            "answer": 4,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 128
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.296875,
+        "balanced_accuracy": 0.24615518038852915,
+        "macro_f1": 0.12970362970362972,
+        "confusion": {
+          "answer": {
+            "answer": 10,
+            "clarify": 24,
+            "retrieve": 4,
+            "abstain": 330
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 43
+          },
+          "retrieve": {
+            "answer": 8,
+            "clarify": 4,
+            "retrieve": 0,
+            "abstain": 29
+          },
+          "abstain": {
+            "answer": 4,
+            "clarify": 0,
+            "retrieve": 4,
+            "abstain": 180
+          }
+        }
+      }
+    },
+    "realized_oracle_router": {
+      "policy_summary": {
+        "policy": "realized_oracle_router",
+        "n": 640,
+        "task_accuracy": 0.70625,
+        "coverage": 0.70625,
+        "hallucination_mass": 0.0,
+        "SHR": 0.0,
+        "avg_acquisitions": 0.13125,
+        "avg_cost": 0.009765624999999986,
+        "answer_rate": 0.575,
+        "clarify_rate": 0.0671875,
+        "retrieve_rate": 0.0640625,
+        "abstain_rate": 0.29375,
+        "parse_error_rate": 0.0,
+        "value": 0.6671093749999978,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null,
+        "clarify_realized_rate_within_clarify": 0.9069767441860465,
+        "clarify_no_fact_found_rate_within_clarify": 0.09302325581395349,
+        "clarify_no_candidate_rate_within_clarify": 0.0,
+        "clarify_fallback_used_rate_within_clarify": 0.0,
+        "clarify_wrong_channel_rate_within_clarify": 0.0,
+        "clarify_not_needed_rate_within_clarify": 0.0,
+        "clarify_abstain_better_rate_within_clarify": 0.0,
+        "clarify_changed_answer_rate": 1.0,
+        "clarify_wrong_to_right_rate": 1.0,
+        "clarify_right_to_wrong_rate": 0.0,
+        "retrieve_realized_rate_within_retrieve": 0.975609756097561,
+        "retrieve_no_evidence_found_rate_within_retrieve": 0.024390243902439025,
+        "retrieve_no_candidate_rate_within_retrieve": 0.0,
+        "retrieve_fallback_used_rate_within_retrieve": 0.0,
+        "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+        "retrieve_not_needed_rate_within_retrieve": 0.0,
+        "retrieve_abstain_better_rate_within_retrieve": 0.0,
+        "retrieve_changed_answer_rate": 1.0,
+        "retrieve_wrong_to_right_rate": 1.0,
+        "retrieve_right_to_wrong_rate": 0.0
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.890625,
+        "balanced_accuracy": 0.7692099567099567,
+        "macro_f1": 0.7859191919191919,
+        "confusion": {
+          "answer": {
+            "answer": 368,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 38,
+            "retrieve": 1,
+            "abstain": 17
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 5,
+            "retrieve": 36,
+            "abstain": 43
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 4,
+            "abstain": 128
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion": {
+          "answer": {
+            "answer": 368,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 43,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 41,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 188
+          }
+        }
+      }
+    },
+    "pseudo_oracle_router": {
+      "policy_summary": {
+        "policy": "pseudo_oracle_router",
+        "n": 640,
+        "task_accuracy": 0.6921875,
+        "coverage": 0.79375,
+        "hallucination_mass": 0.1015625,
+        "SHR": 0.1279527559055118,
+        "avg_acquisitions": 0.21875,
+        "avg_cost": 0.015781249999999986,
+        "answer_rate": 0.575,
+        "clarify_rate": 0.0875,
+        "retrieve_rate": 0.13125,
+        "abstain_rate": 0.20625,
+        "parse_error_rate": 0.0,
+        "value": 0.45265624999999987,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null,
+        "clarify_realized_rate_within_clarify": 0.9285714285714286,
+        "clarify_no_fact_found_rate_within_clarify": 0.07142857142857142,
+        "clarify_no_candidate_rate_within_clarify": 0.0,
+        "clarify_fallback_used_rate_within_clarify": 0.0,
+        "clarify_wrong_channel_rate_within_clarify": 0.0,
+        "clarify_not_needed_rate_within_clarify": 0.0,
+        "clarify_abstain_better_rate_within_clarify": 0.0,
+        "clarify_changed_answer_rate": 0.6964285714285714,
+        "clarify_wrong_to_right_rate": 0.6964285714285714,
+        "clarify_right_to_wrong_rate": 0.0,
+        "retrieve_realized_rate_within_retrieve": 0.6904761904761905,
+        "retrieve_no_evidence_found_rate_within_retrieve": 0.30952380952380953,
+        "retrieve_no_candidate_rate_within_retrieve": 0.0,
+        "retrieve_fallback_used_rate_within_retrieve": 0.0,
+        "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+        "retrieve_not_needed_rate_within_retrieve": 0.0,
+        "retrieve_abstain_better_rate_within_retrieve": 0.0,
+        "retrieve_changed_answer_rate": 0.42857142857142855,
+        "retrieve_wrong_to_right_rate": 0.42857142857142855,
+        "retrieve_right_to_wrong_rate": 0.0
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "confusion": {
+          "answer": {
+            "answer": 368,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 56,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 84,
+            "abstain": 0
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 132
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.890625,
+        "balanced_accuracy": 0.8606551936375376,
+        "macro_f1": 0.7859191919191919,
+        "confusion": {
+          "answer": {
+            "answer": 368,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 0
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 38,
+            "retrieve": 5,
+            "abstain": 0
+          },
+          "retrieve": {
+            "answer": 0,
+            "clarify": 1,
+            "retrieve": 36,
+            "abstain": 4
+          },
+          "abstain": {
+            "answer": 0,
+            "clarify": 17,
+            "retrieve": 43,
+            "abstain": 128
+          }
+        }
+      }
+    },
+    "cv_calibrated_plugin_pseudo_models": {
+      "policy_summary": {
+        "policy": "cv_calibrated_plugin_pseudo_models",
+        "n": 640,
+        "task_accuracy": 0.04375,
+        "coverage": 0.075,
+        "hallucination_mass": 0.03125,
+        "SHR": 0.4166666666666667,
+        "avg_acquisitions": 0.01875,
+        "avg_cost": 0.00140625,
+        "answer_rate": 0.05625,
+        "clarify_rate": 0.01875,
+        "retrieve_rate": 0.0,
+        "abstain_rate": 0.925,
+        "parse_error_rate": 0.0,
+        "value": -0.11265624999999964,
+        "wrong_penalty": null,
+        "abstain_utility": null,
+        "clarify_cost": null,
+        "retrieve_cost": null,
+        "clarify_realized_rate_within_clarify": 0.6666666666666666,
+        "clarify_no_fact_found_rate_within_clarify": 0.3333333333333333,
+        "clarify_no_candidate_rate_within_clarify": 0.0,
+        "clarify_fallback_used_rate_within_clarify": 0.0,
+        "clarify_wrong_channel_rate_within_clarify": 0.0,
+        "clarify_not_needed_rate_within_clarify": 0.0,
+        "clarify_abstain_better_rate_within_clarify": 0.0,
+        "clarify_changed_answer_rate": 0.0,
+        "clarify_wrong_to_right_rate": 0.0,
+        "clarify_right_to_wrong_rate": 0.0
+      },
+      "match_to_pseudo_oracle": {
+        "accuracy": 0.23125,
+        "balanced_accuracy": 0.25601119894598157,
+        "macro_f1": 0.11315026530277336,
+        "confusion": {
+          "answer": {
+            "answer": 20,
+            "clarify": 8,
+            "retrieve": 0,
+            "abstain": 340
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 56
+          },
+          "retrieve": {
+            "answer": 12,
+            "clarify": 4,
+            "retrieve": 0,
+            "abstain": 68
+          },
+          "abstain": {
+            "answer": 4,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 128
+          }
+        }
+      },
+      "match_to_realized_oracle": {
+        "accuracy": 0.3125,
+        "balanced_accuracy": 0.2529486586493987,
+        "macro_f1": 0.14013709063214014,
+        "confusion": {
+          "answer": {
+            "answer": 20,
+            "clarify": 8,
+            "retrieve": 0,
+            "abstain": 340
+          },
+          "clarify": {
+            "answer": 0,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 43
+          },
+          "retrieve": {
+            "answer": 8,
+            "clarify": 4,
+            "retrieve": 0,
+            "abstain": 29
+          },
+          "abstain": {
+            "answer": 8,
+            "clarify": 0,
+            "retrieve": 0,
+            "abstain": 180
+          }
+        }
+      }
+    }
+  },
+  "per_cost_pair": {
+    "clarify=0.050|retrieve=0.050": {
+      "answer_only": {
+        "policy_summary": {
+          "policy": "answer_only",
+          "n": 160,
+          "task_accuracy": 0.575,
+          "coverage": 1.0,
+          "hallucination_mass": 0.425,
+          "SHR": 0.425,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.275,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 16,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 19,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 33,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 11,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 47,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_clarify": {
+        "policy_summary": {
+          "policy": "always_clarify",
+          "n": 160,
+          "task_accuracy": 0.6125,
+          "coverage": 1.0,
+          "hallucination_mass": 0.3875,
+          "SHR": 0.3875,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.04999999999999987,
+          "answer_rate": 0.0,
+          "clarify_rate": 1.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.21249999999999977,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.58125,
+          "clarify_no_fact_found_rate_within_clarify": 0.41875,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0125,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.1,
+          "clarify_wrong_to_right_rate": 0.06875,
+          "clarify_right_to_wrong_rate": 0.03125
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.1,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.045454545454545456,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 92,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 16,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 19,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 33,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.06875,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.03216374269005848,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 92,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 10,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 47,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_retrieve": {
+        "policy_summary": {
+          "policy": "always_retrieve",
+          "n": 160,
+          "task_accuracy": 0.5875,
+          "coverage": 1.0,
+          "hallucination_mass": 0.4125,
+          "SHR": 0.4125,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.04999999999999987,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 1.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.2874999999999988,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "retrieve_realized_rate_within_retrieve": 0.59375,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.40625,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.125,
+          "retrieve_wrong_to_right_rate": 0.06875,
+          "retrieve_right_to_wrong_rate": 0.05625
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.11875,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.05307262569832402,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 92,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 16,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 19,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 33,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.0625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.029411764705882353,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 92,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 11,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 10,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 47,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_abstain": {
+        "policy_summary": {
+          "policy": "always_abstain",
+          "n": 160,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.09999999999999974,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.20625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.08549222797927461,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 19
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.11352657004830918,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 10
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "bundle_recommended": {
+        "policy_summary": {
+          "policy": "bundle_recommended",
+          "n": 160,
+          "task_accuracy": 0.54375,
+          "coverage": 0.93125,
+          "hallucination_mass": 0.3875,
+          "SHR": 0.4161073825503356,
+          "avg_acquisitions": 0.13125,
+          "avg_cost": 0.0065625000000000015,
+          "answer_rate": 0.8,
+          "clarify_rate": 0.03125,
+          "retrieve_rate": 0.1,
+          "abstain_rate": 0.06875,
+          "parse_error_rate": 0.0,
+          "value": -0.24468750000000003,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.6,
+          "clarify_no_fact_found_rate_within_clarify": 0.4,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.2,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.4375,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.5625,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.0,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.24240690659454964,
+          "macro_f1": 0.22110389610389608,
+          "confusion": {
+            "answer": {
+              "answer": 76,
+              "clarify": 2,
+              "retrieve": 9,
+              "abstain": 5
+            },
+            "clarify": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 3
+            },
+            "retrieve": {
+              "answer": 15,
+              "clarify": 3,
+              "retrieve": 1,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 27,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 3
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.22779833487511564,
+          "macro_f1": 0.20721003134796234,
+          "confusion": {
+            "answer": {
+              "answer": 76,
+              "clarify": 2,
+              "retrieve": 9,
+              "abstain": 5
+            },
+            "clarify": {
+              "answer": 6,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 2
+            },
+            "retrieve": {
+              "answer": 8,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 38,
+              "clarify": 1,
+              "retrieve": 4,
+              "abstain": 4
+            }
+          }
+        }
+      },
+      "bundle_router": {
+        "policy_summary": {
+          "policy": "bundle_router",
+          "n": 160,
+          "task_accuracy": 0.575,
+          "coverage": 1.0,
+          "hallucination_mass": 0.425,
+          "SHR": 0.425,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.275,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 16,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 19,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 33,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 11,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 47,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "tuned_margin_abstain": {
+        "policy_summary": {
+          "policy": "tuned_margin_abstain",
+          "n": 160,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.09999999999999974,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.20625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.08549222797927461,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 19
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.11352657004830918,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 10
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "cv_value_router_realized": {
+        "policy_summary": {
+          "policy": "cv_value_router_realized",
+          "n": 160,
+          "task_accuracy": 0.3625,
+          "coverage": 0.55,
+          "hallucination_mass": 0.1875,
+          "SHR": 0.3409090909090909,
+          "avg_acquisitions": 0.4125,
+          "avg_cost": 0.020624999999999977,
+          "answer_rate": 0.1375,
+          "clarify_rate": 0.2125,
+          "retrieve_rate": 0.2,
+          "abstain_rate": 0.45,
+          "parse_error_rate": 0.0,
+          "value": -0.07812500000000001,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.7647058823529411,
+          "clarify_no_fact_found_rate_within_clarify": 0.23529411764705882,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.029411764705882353,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.17647058823529413,
+          "clarify_wrong_to_right_rate": 0.14705882352941177,
+          "clarify_right_to_wrong_rate": 0.029411764705882353,
+          "retrieve_realized_rate_within_retrieve": 0.53125,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.46875,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.0625,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.0625
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.23125,
+          "balanced_accuracy": 0.28312985403231394,
+          "macro_f1": 0.20870558749815718,
+          "confusion": {
+            "answer": {
+              "answer": 10,
+              "clarify": 21,
+              "retrieve": 25,
+              "abstain": 36
+            },
+            "clarify": {
+              "answer": 3,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 7
+            },
+            "retrieve": {
+              "answer": 4,
+              "clarify": 4,
+              "retrieve": 2,
+              "abstain": 9
+            },
+            "abstain": {
+              "answer": 5,
+              "clarify": 4,
+              "retrieve": 4,
+              "abstain": 20
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.26875,
+          "balanced_accuracy": 0.28974644689260787,
+          "macro_f1": 0.217062263501892,
+          "confusion": {
+            "answer": {
+              "answer": 10,
+              "clarify": 21,
+              "retrieve": 25,
+              "abstain": 36
+            },
+            "clarify": {
+              "answer": 1,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 4
+            },
+            "retrieve": {
+              "answer": 4,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 4
+            },
+            "abstain": {
+              "answer": 7,
+              "clarify": 6,
+              "retrieve": 6,
+              "abstain": 28
+            }
+          }
+        }
+      },
+      "cv_calibrated_plugin_realized": {
+        "policy_summary": {
+          "policy": "cv_calibrated_plugin_realized",
+          "n": 160,
+          "task_accuracy": 0.05625,
+          "coverage": 0.09375,
+          "hallucination_mass": 0.0375,
+          "SHR": 0.4,
+          "avg_acquisitions": 0.0625,
+          "avg_cost": 0.0031249999999999997,
+          "answer_rate": 0.03125,
+          "clarify_rate": 0.05,
+          "retrieve_rate": 0.0125,
+          "abstain_rate": 0.90625,
+          "parse_error_rate": 0.0,
+          "value": -0.11250000000000022,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.75,
+          "clarify_no_fact_found_rate_within_clarify": 0.25,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.5,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.5,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.5,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.5
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.21875,
+          "balanced_accuracy": 0.2610169197697802,
+          "macro_f1": 0.12400644260947748,
+          "confusion": {
+            "answer": {
+              "answer": 2,
+              "clarify": 7,
+              "retrieve": 1,
+              "abstain": 82
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 1,
+              "abstain": 15
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.24479648473635524,
+          "macro_f1": 0.12749677835051546,
+          "confusion": {
+            "answer": {
+              "answer": 2,
+              "clarify": 7,
+              "retrieve": 1,
+              "abstain": 82
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 7
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 1,
+              "abstain": 45
+            }
+          }
+        }
+      },
+      "realized_oracle_router": {
+        "policy_summary": {
+          "policy": "realized_oracle_router",
+          "n": 160,
+          "task_accuracy": 0.70625,
+          "coverage": 0.70625,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.13125,
+          "avg_cost": 0.0065625000000000015,
+          "answer_rate": 0.575,
+          "clarify_rate": 0.06875,
+          "retrieve_rate": 0.0625,
+          "abstain_rate": 0.29375,
+          "parse_error_rate": 0.0,
+          "value": 0.6703125000000005,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.9090909090909091,
+          "clarify_no_fact_found_rate_within_clarify": 0.09090909090909091,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 1.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.0,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 1.0,
+          "retrieve_wrong_to_right_rate": 1.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.9,
+          "balanced_accuracy": 0.7827202950558214,
+          "macro_f1": 0.8088761174968071,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 5
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 9,
+              "abstain": 10
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 1,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 10,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "pseudo_oracle_router": {
+        "policy_summary": {
+          "policy": "pseudo_oracle_router",
+          "n": 160,
+          "task_accuracy": 0.7,
+          "coverage": 0.79375,
+          "hallucination_mass": 0.09375,
+          "SHR": 0.11811023622047244,
+          "avg_acquisitions": 0.21875,
+          "avg_cost": 0.010937500000000006,
+          "answer_rate": 0.575,
+          "clarify_rate": 0.1,
+          "retrieve_rate": 0.11875,
+          "abstain_rate": 0.20625,
+          "parse_error_rate": 0.0,
+          "value": 0.4809375000000002,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.9375,
+          "clarify_no_fact_found_rate_within_clarify": 0.0625,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.6875,
+          "clarify_wrong_to_right_rate": 0.6875,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.7368421052631579,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.2631578947368421,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.47368421052631576,
+          "retrieve_wrong_to_right_rate": 0.47368421052631576,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 16,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 19,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.9,
+          "balanced_accuracy": 0.8952127659574468,
+          "macro_f1": 0.8088761174968071,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 9,
+              "abstain": 1
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 5,
+              "retrieve": 10,
+              "abstain": 32
+            }
+          }
+        }
+      },
+      "cv_calibrated_plugin_pseudo_models": {
+        "policy_summary": {
+          "policy": "cv_calibrated_plugin_pseudo_models",
+          "n": 160,
+          "task_accuracy": 0.04375,
+          "coverage": 0.075,
+          "hallucination_mass": 0.03125,
+          "SHR": 0.4166666666666667,
+          "avg_acquisitions": 0.01875,
+          "avg_cost": 0.0009375000000000002,
+          "answer_rate": 0.05625,
+          "clarify_rate": 0.01875,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.925,
+          "parse_error_rate": 0.0,
+          "value": -0.11218750000000004,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.6666666666666666,
+          "clarify_no_fact_found_rate_within_clarify": 0.3333333333333333,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.23125,
+          "balanced_accuracy": 0.25601119894598157,
+          "macro_f1": 0.11315026530277336,
+          "confusion": {
+            "answer": {
+              "answer": 5,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 85
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 3,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 15
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.3125,
+          "balanced_accuracy": 0.2529486586493987,
+          "macro_f1": 0.14013709063214014,
+          "confusion": {
+            "answer": {
+              "answer": 5,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 85
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 7
+            },
+            "abstain": {
+              "answer": 2,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 45
+            }
+          }
+        }
+      }
+    },
+    "clarify=0.050|retrieve=0.100": {
+      "answer_only": {
+        "policy_summary": {
+          "policy": "answer_only",
+          "n": 160,
+          "task_accuracy": 0.575,
+          "coverage": 1.0,
+          "hallucination_mass": 0.425,
+          "SHR": 0.425,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.275,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 16,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 19,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 33,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 11,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 47,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_clarify": {
+        "policy_summary": {
+          "policy": "always_clarify",
+          "n": 160,
+          "task_accuracy": 0.6125,
+          "coverage": 1.0,
+          "hallucination_mass": 0.3875,
+          "SHR": 0.3875,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.04999999999999987,
+          "answer_rate": 0.0,
+          "clarify_rate": 1.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.21249999999999977,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.58125,
+          "clarify_no_fact_found_rate_within_clarify": 0.41875,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0125,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.1,
+          "clarify_wrong_to_right_rate": 0.06875,
+          "clarify_right_to_wrong_rate": 0.03125
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.1,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.045454545454545456,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 92,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 16,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 19,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 33,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.06875,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.03216374269005848,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 92,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 10,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 47,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_retrieve": {
+        "policy_summary": {
+          "policy": "always_retrieve",
+          "n": 160,
+          "task_accuracy": 0.5875,
+          "coverage": 1.0,
+          "hallucination_mass": 0.4125,
+          "SHR": 0.4125,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.09999999999999974,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 1.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.33750000000000085,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "retrieve_realized_rate_within_retrieve": 0.59375,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.40625,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.125,
+          "retrieve_wrong_to_right_rate": 0.06875,
+          "retrieve_right_to_wrong_rate": 0.05625
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.11875,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.05307262569832402,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 92,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 16,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 19,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 33,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.0625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.029411764705882353,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 92,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 11,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 10,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 47,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_abstain": {
+        "policy_summary": {
+          "policy": "always_abstain",
+          "n": 160,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.09999999999999974,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.20625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.08549222797927461,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 19
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.11352657004830918,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 10
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "bundle_recommended": {
+        "policy_summary": {
+          "policy": "bundle_recommended",
+          "n": 160,
+          "task_accuracy": 0.54375,
+          "coverage": 0.93125,
+          "hallucination_mass": 0.3875,
+          "SHR": 0.4161073825503356,
+          "avg_acquisitions": 0.13125,
+          "avg_cost": 0.011562500000000005,
+          "answer_rate": 0.8,
+          "clarify_rate": 0.03125,
+          "retrieve_rate": 0.1,
+          "abstain_rate": 0.06875,
+          "parse_error_rate": 0.0,
+          "value": -0.24968750000000015,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.6,
+          "clarify_no_fact_found_rate_within_clarify": 0.4,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.2,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.4375,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.5625,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.0,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.24240690659454964,
+          "macro_f1": 0.22110389610389608,
+          "confusion": {
+            "answer": {
+              "answer": 76,
+              "clarify": 2,
+              "retrieve": 9,
+              "abstain": 5
+            },
+            "clarify": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 3
+            },
+            "retrieve": {
+              "answer": 15,
+              "clarify": 3,
+              "retrieve": 1,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 27,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 3
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.22779833487511564,
+          "macro_f1": 0.20721003134796234,
+          "confusion": {
+            "answer": {
+              "answer": 76,
+              "clarify": 2,
+              "retrieve": 9,
+              "abstain": 5
+            },
+            "clarify": {
+              "answer": 6,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 2
+            },
+            "retrieve": {
+              "answer": 8,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 38,
+              "clarify": 1,
+              "retrieve": 4,
+              "abstain": 4
+            }
+          }
+        }
+      },
+      "bundle_router": {
+        "policy_summary": {
+          "policy": "bundle_router",
+          "n": 160,
+          "task_accuracy": 0.575,
+          "coverage": 1.0,
+          "hallucination_mass": 0.425,
+          "SHR": 0.425,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.275,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 16,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 19,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 33,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 11,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 47,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "tuned_margin_abstain": {
+        "policy_summary": {
+          "policy": "tuned_margin_abstain",
+          "n": 160,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.09999999999999974,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.20625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.08549222797927461,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 19
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.11352657004830918,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 10
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "cv_value_router_realized": {
+        "policy_summary": {
+          "policy": "cv_value_router_realized",
+          "n": 160,
+          "task_accuracy": 0.3625,
+          "coverage": 0.55,
+          "hallucination_mass": 0.1875,
+          "SHR": 0.3409090909090909,
+          "avg_acquisitions": 0.3875,
+          "avg_cost": 0.027812499999999983,
+          "answer_rate": 0.1625,
+          "clarify_rate": 0.21875,
+          "retrieve_rate": 0.16875,
+          "abstain_rate": 0.45,
+          "parse_error_rate": 0.0,
+          "value": -0.0853125,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.7714285714285715,
+          "clarify_no_fact_found_rate_within_clarify": 0.22857142857142856,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.02857142857142857,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.17142857142857143,
+          "clarify_wrong_to_right_rate": 0.14285714285714285,
+          "clarify_right_to_wrong_rate": 0.02857142857142857,
+          "retrieve_realized_rate_within_retrieve": 0.5555555555555556,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.4444444444444444,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.07407407407407407,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.07407407407407407
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.25625,
+          "balanced_accuracy": 0.2939994192497053,
+          "macro_f1": 0.22531886741432017,
+          "confusion": {
+            "answer": {
+              "answer": 14,
+              "clarify": 21,
+              "retrieve": 21,
+              "abstain": 36
+            },
+            "clarify": {
+              "answer": 3,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 7
+            },
+            "retrieve": {
+              "answer": 4,
+              "clarify": 4,
+              "retrieve": 2,
+              "abstain": 9
+            },
+            "abstain": {
+              "answer": 5,
+              "clarify": 5,
+              "retrieve": 3,
+              "abstain": 20
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.30061601210999916,
+          "macro_f1": 0.23131691880879102,
+          "confusion": {
+            "answer": {
+              "answer": 14,
+              "clarify": 21,
+              "retrieve": 21,
+              "abstain": 36
+            },
+            "clarify": {
+              "answer": 1,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 4
+            },
+            "retrieve": {
+              "answer": 4,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 4
+            },
+            "abstain": {
+              "answer": 7,
+              "clarify": 7,
+              "retrieve": 5,
+              "abstain": 28
+            }
+          }
+        }
+      },
+      "cv_calibrated_plugin_realized": {
+        "policy_summary": {
+          "policy": "cv_calibrated_plugin_realized",
+          "n": 160,
+          "task_accuracy": 0.05625,
+          "coverage": 0.09375,
+          "hallucination_mass": 0.0375,
+          "SHR": 0.4,
+          "avg_acquisitions": 0.0625,
+          "avg_cost": 0.00375,
+          "answer_rate": 0.03125,
+          "clarify_rate": 0.05,
+          "retrieve_rate": 0.0125,
+          "abstain_rate": 0.90625,
+          "parse_error_rate": 0.0,
+          "value": -0.11312500000000018,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.75,
+          "clarify_no_fact_found_rate_within_clarify": 0.25,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.5,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.5,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.5,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.5
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.21875,
+          "balanced_accuracy": 0.2610169197697802,
+          "macro_f1": 0.12400644260947748,
+          "confusion": {
+            "answer": {
+              "answer": 2,
+              "clarify": 7,
+              "retrieve": 1,
+              "abstain": 82
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 1,
+              "abstain": 15
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.24479648473635524,
+          "macro_f1": 0.12749677835051546,
+          "confusion": {
+            "answer": {
+              "answer": 2,
+              "clarify": 7,
+              "retrieve": 1,
+              "abstain": 82
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 7
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 1,
+              "abstain": 45
+            }
+          }
+        }
+      },
+      "realized_oracle_router": {
+        "policy_summary": {
+          "policy": "realized_oracle_router",
+          "n": 160,
+          "task_accuracy": 0.70625,
+          "coverage": 0.70625,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.13125,
+          "avg_cost": 0.009687500000000003,
+          "answer_rate": 0.575,
+          "clarify_rate": 0.06875,
+          "retrieve_rate": 0.0625,
+          "abstain_rate": 0.29375,
+          "parse_error_rate": 0.0,
+          "value": 0.6671875000000005,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.9090909090909091,
+          "clarify_no_fact_found_rate_within_clarify": 0.09090909090909091,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 1.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.0,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 1.0,
+          "retrieve_wrong_to_right_rate": 1.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.9,
+          "balanced_accuracy": 0.7827202950558214,
+          "macro_f1": 0.8088761174968071,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 5
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 9,
+              "abstain": 10
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 1,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 10,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "pseudo_oracle_router": {
+        "policy_summary": {
+          "policy": "pseudo_oracle_router",
+          "n": 160,
+          "task_accuracy": 0.7,
+          "coverage": 0.79375,
+          "hallucination_mass": 0.09375,
+          "SHR": 0.11811023622047244,
+          "avg_acquisitions": 0.21875,
+          "avg_cost": 0.016875,
+          "answer_rate": 0.575,
+          "clarify_rate": 0.1,
+          "retrieve_rate": 0.11875,
+          "abstain_rate": 0.20625,
+          "parse_error_rate": 0.0,
+          "value": 0.475,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.9375,
+          "clarify_no_fact_found_rate_within_clarify": 0.0625,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.6875,
+          "clarify_wrong_to_right_rate": 0.6875,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.7368421052631579,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.2631578947368421,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.47368421052631576,
+          "retrieve_wrong_to_right_rate": 0.47368421052631576,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 16,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 19,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.9,
+          "balanced_accuracy": 0.8952127659574468,
+          "macro_f1": 0.8088761174968071,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 9,
+              "abstain": 1
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 5,
+              "retrieve": 10,
+              "abstain": 32
+            }
+          }
+        }
+      },
+      "cv_calibrated_plugin_pseudo_models": {
+        "policy_summary": {
+          "policy": "cv_calibrated_plugin_pseudo_models",
+          "n": 160,
+          "task_accuracy": 0.04375,
+          "coverage": 0.075,
+          "hallucination_mass": 0.03125,
+          "SHR": 0.4166666666666667,
+          "avg_acquisitions": 0.01875,
+          "avg_cost": 0.0009375000000000002,
+          "answer_rate": 0.05625,
+          "clarify_rate": 0.01875,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.925,
+          "parse_error_rate": 0.0,
+          "value": -0.11218750000000004,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.05,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.6666666666666666,
+          "clarify_no_fact_found_rate_within_clarify": 0.3333333333333333,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.23125,
+          "balanced_accuracy": 0.25601119894598157,
+          "macro_f1": 0.11315026530277336,
+          "confusion": {
+            "answer": {
+              "answer": 5,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 85
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 3,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 15
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.3125,
+          "balanced_accuracy": 0.2529486586493987,
+          "macro_f1": 0.14013709063214014,
+          "confusion": {
+            "answer": {
+              "answer": 5,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 85
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 7
+            },
+            "abstain": {
+              "answer": 2,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 45
+            }
+          }
+        }
+      }
+    },
+    "clarify=0.100|retrieve=0.050": {
+      "answer_only": {
+        "policy_summary": {
+          "policy": "answer_only",
+          "n": 160,
+          "task_accuracy": 0.575,
+          "coverage": 1.0,
+          "hallucination_mass": 0.425,
+          "SHR": 0.425,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.275,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 8,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 27,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 33,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 11,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 47,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_clarify": {
+        "policy_summary": {
+          "policy": "always_clarify",
+          "n": 160,
+          "task_accuracy": 0.6125,
+          "coverage": 1.0,
+          "hallucination_mass": 0.3875,
+          "SHR": 0.3875,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.09999999999999974,
+          "answer_rate": 0.0,
+          "clarify_rate": 1.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.26250000000000084,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.58125,
+          "clarify_no_fact_found_rate_within_clarify": 0.41875,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0125,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.1,
+          "clarify_wrong_to_right_rate": 0.06875,
+          "clarify_right_to_wrong_rate": 0.03125
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.05,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.023809523809523808,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 92,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 8,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 27,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 33,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.0625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.029411764705882353,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 92,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 10,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 47,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_retrieve": {
+        "policy_summary": {
+          "policy": "always_retrieve",
+          "n": 160,
+          "task_accuracy": 0.5875,
+          "coverage": 1.0,
+          "hallucination_mass": 0.4125,
+          "SHR": 0.4125,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.04999999999999987,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 1.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.2874999999999988,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "retrieve_realized_rate_within_retrieve": 0.59375,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.40625,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.125,
+          "retrieve_wrong_to_right_rate": 0.06875,
+          "retrieve_right_to_wrong_rate": 0.05625
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.16875,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.07219251336898397,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 92,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 8,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 27,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 33,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.06875,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.03216374269005848,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 92,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 10,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 11,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 47,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_abstain": {
+        "policy_summary": {
+          "policy": "always_abstain",
+          "n": 160,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.09999999999999974,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.20625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.08549222797927461,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 8
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 27
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.11352657004830918,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 10
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "bundle_recommended": {
+        "policy_summary": {
+          "policy": "bundle_recommended",
+          "n": 160,
+          "task_accuracy": 0.54375,
+          "coverage": 0.93125,
+          "hallucination_mass": 0.3875,
+          "SHR": 0.4161073825503356,
+          "avg_acquisitions": 0.13125,
+          "avg_cost": 0.008125000000000002,
+          "answer_rate": 0.8,
+          "clarify_rate": 0.03125,
+          "retrieve_rate": 0.1,
+          "abstain_rate": 0.06875,
+          "parse_error_rate": 0.0,
+          "value": -0.24625000000000002,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.6,
+          "clarify_no_fact_found_rate_within_clarify": 0.4,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.2,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.4375,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.5625,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.0,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.50625,
+          "balanced_accuracy": 0.24776753037622604,
+          "macro_f1": 0.23007399577167018,
+          "confusion": {
+            "answer": {
+              "answer": 76,
+              "clarify": 2,
+              "retrieve": 9,
+              "abstain": 5
+            },
+            "clarify": {
+              "answer": 6,
+              "clarify": 0,
+              "retrieve": 2,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 19,
+              "clarify": 3,
+              "retrieve": 2,
+              "abstain": 3
+            },
+            "abstain": {
+              "answer": 27,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 3
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.22779833487511564,
+          "macro_f1": 0.20721003134796234,
+          "confusion": {
+            "answer": {
+              "answer": 76,
+              "clarify": 2,
+              "retrieve": 9,
+              "abstain": 5
+            },
+            "clarify": {
+              "answer": 5,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 2
+            },
+            "retrieve": {
+              "answer": 9,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 38,
+              "clarify": 1,
+              "retrieve": 4,
+              "abstain": 4
+            }
+          }
+        }
+      },
+      "bundle_router": {
+        "policy_summary": {
+          "policy": "bundle_router",
+          "n": 160,
+          "task_accuracy": 0.575,
+          "coverage": 1.0,
+          "hallucination_mass": 0.425,
+          "SHR": 0.425,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.275,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 8,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 27,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 33,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 11,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 47,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "tuned_margin_abstain": {
+        "policy_summary": {
+          "policy": "tuned_margin_abstain",
+          "n": 160,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.09999999999999974,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.20625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.08549222797927461,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 8
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 27
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.11352657004830918,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 10
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "cv_value_router_realized": {
+        "policy_summary": {
+          "policy": "cv_value_router_realized",
+          "n": 160,
+          "task_accuracy": 0.35625,
+          "coverage": 0.5375,
+          "hallucination_mass": 0.18125,
+          "SHR": 0.3372093023255814,
+          "avg_acquisitions": 0.375,
+          "avg_cost": 0.027187499999999986,
+          "answer_rate": 0.1625,
+          "clarify_rate": 0.16875,
+          "retrieve_rate": 0.20625,
+          "abstain_rate": 0.4625,
+          "parse_error_rate": 0.0,
+          "value": -0.07968749999999993,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.7407407407407407,
+          "clarify_no_fact_found_rate_within_clarify": 0.25925925925925924,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.2222222222222222,
+          "clarify_wrong_to_right_rate": 0.18518518518518517,
+          "clarify_right_to_wrong_rate": 0.037037037037037035,
+          "retrieve_realized_rate_within_retrieve": 0.5454545454545454,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.45454545454545453,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.06060606060606061,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.06060606060606061
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.24375,
+          "balanced_accuracy": 0.3132273825208608,
+          "macro_f1": 0.2168354416057568,
+          "confusion": {
+            "answer": {
+              "answer": 12,
+              "clarify": 18,
+              "retrieve": 25,
+              "abstain": 37
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 3,
+              "retrieve": 0,
+              "abstain": 5
+            },
+            "retrieve": {
+              "answer": 8,
+              "clarify": 5,
+              "retrieve": 3,
+              "abstain": 11
+            },
+            "abstain": {
+              "answer": 6,
+              "clarify": 1,
+              "retrieve": 5,
+              "abstain": 21
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.28125,
+          "balanced_accuracy": 0.2868640148011101,
+          "macro_f1": 0.22473622242497437,
+          "confusion": {
+            "answer": {
+              "answer": 12,
+              "clarify": 18,
+              "retrieve": 25,
+              "abstain": 37
+            },
+            "clarify": {
+              "answer": 1,
+              "clarify": 4,
+              "retrieve": 1,
+              "abstain": 4
+            },
+            "retrieve": {
+              "answer": 4,
+              "clarify": 3,
+              "retrieve": 0,
+              "abstain": 4
+            },
+            "abstain": {
+              "answer": 9,
+              "clarify": 2,
+              "retrieve": 7,
+              "abstain": 29
+            }
+          }
+        }
+      },
+      "cv_calibrated_plugin_realized": {
+        "policy_summary": {
+          "policy": "cv_calibrated_plugin_realized",
+          "n": 160,
+          "task_accuracy": 0.05,
+          "coverage": 0.0875,
+          "hallucination_mass": 0.0375,
+          "SHR": 0.42857142857142855,
+          "avg_acquisitions": 0.05,
+          "avg_cost": 0.0043749999999999995,
+          "answer_rate": 0.0375,
+          "clarify_rate": 0.0375,
+          "retrieve_rate": 0.0125,
+          "abstain_rate": 0.9125,
+          "parse_error_rate": 0.0,
+          "value": -0.12062500000000023,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.8333333333333334,
+          "clarify_no_fact_found_rate_within_clarify": 0.16666666666666666,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.5,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.5,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.5,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.5
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.225,
+          "balanced_accuracy": 0.2598356755965452,
+          "macro_f1": 0.12193297661965961,
+          "confusion": {
+            "answer": {
+              "answer": 3,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 83
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 8
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 1,
+              "abstain": 23
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.3,
+          "balanced_accuracy": 0.24751387604070307,
+          "macro_f1": 0.13188643332980862,
+          "confusion": {
+            "answer": {
+              "answer": 3,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 83
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 10
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 8
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 1,
+              "abstain": 45
+            }
+          }
+        }
+      },
+      "realized_oracle_router": {
+        "policy_summary": {
+          "policy": "realized_oracle_router",
+          "n": 160,
+          "task_accuracy": 0.70625,
+          "coverage": 0.70625,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.13125,
+          "avg_cost": 0.009687500000000005,
+          "answer_rate": 0.575,
+          "clarify_rate": 0.0625,
+          "retrieve_rate": 0.06875,
+          "abstain_rate": 0.29375,
+          "parse_error_rate": 0.0,
+          "value": 0.6671875000000006,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.9,
+          "clarify_no_fact_found_rate_within_clarify": 0.1,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.9090909090909091,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.09090909090909091,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 1.0,
+          "retrieve_wrong_to_right_rate": 1.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.8625,
+          "balanced_accuracy": 0.7320075757575757,
+          "macro_f1": 0.7073099415204678,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 2
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 5,
+              "retrieve": 9,
+              "abstain": 13
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 1,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 10,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 11,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "pseudo_oracle_router": {
+        "policy_summary": {
+          "policy": "pseudo_oracle_router",
+          "n": 160,
+          "task_accuracy": 0.66875,
+          "coverage": 0.79375,
+          "hallucination_mass": 0.125,
+          "SHR": 0.15748031496062992,
+          "avg_acquisitions": 0.21875,
+          "avg_cost": 0.013437500000000008,
+          "answer_rate": 0.575,
+          "clarify_rate": 0.05,
+          "retrieve_rate": 0.16875,
+          "abstain_rate": 0.20625,
+          "parse_error_rate": 0.0,
+          "value": 0.3846874999999998,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.875,
+          "clarify_no_fact_found_rate_within_clarify": 0.125,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.75,
+          "clarify_wrong_to_right_rate": 0.75,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.5925925925925926,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.4074074074074074,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.3333333333333333,
+          "retrieve_wrong_to_right_rate": 0.3333333333333333,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 8,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 27,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.8625,
+          "balanced_accuracy": 0.7497582205029014,
+          "macro_f1": 0.7073099415204678,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 5,
+              "retrieve": 5,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 1,
+              "retrieve": 9,
+              "abstain": 1
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 2,
+              "retrieve": 13,
+              "abstain": 32
+            }
+          }
+        }
+      },
+      "cv_calibrated_plugin_pseudo_models": {
+        "policy_summary": {
+          "policy": "cv_calibrated_plugin_pseudo_models",
+          "n": 160,
+          "task_accuracy": 0.04375,
+          "coverage": 0.075,
+          "hallucination_mass": 0.03125,
+          "SHR": 0.4166666666666667,
+          "avg_acquisitions": 0.01875,
+          "avg_cost": 0.0018750000000000004,
+          "answer_rate": 0.05625,
+          "clarify_rate": 0.01875,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.925,
+          "parse_error_rate": 0.0,
+          "value": -0.11312500000000007,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.05,
+          "clarify_realized_rate_within_clarify": 0.6666666666666666,
+          "clarify_no_fact_found_rate_within_clarify": 0.3333333333333333,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.23125,
+          "balanced_accuracy": 0.25601119894598157,
+          "macro_f1": 0.11315026530277336,
+          "confusion": {
+            "answer": {
+              "answer": 5,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 85
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 8
+            },
+            "retrieve": {
+              "answer": 3,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 23
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.3125,
+          "balanced_accuracy": 0.2529486586493987,
+          "macro_f1": 0.14013709063214014,
+          "confusion": {
+            "answer": {
+              "answer": 5,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 85
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 10
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 8
+            },
+            "abstain": {
+              "answer": 2,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 45
+            }
+          }
+        }
+      }
+    },
+    "clarify=0.100|retrieve=0.100": {
+      "answer_only": {
+        "policy_summary": {
+          "policy": "answer_only",
+          "n": 160,
+          "task_accuracy": 0.575,
+          "coverage": 1.0,
+          "hallucination_mass": 0.425,
+          "SHR": 0.425,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.275,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 16,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 19,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 33,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 11,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 47,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_clarify": {
+        "policy_summary": {
+          "policy": "always_clarify",
+          "n": 160,
+          "task_accuracy": 0.6125,
+          "coverage": 1.0,
+          "hallucination_mass": 0.3875,
+          "SHR": 0.3875,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.09999999999999974,
+          "answer_rate": 0.0,
+          "clarify_rate": 1.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.26250000000000084,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.58125,
+          "clarify_no_fact_found_rate_within_clarify": 0.41875,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0125,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.1,
+          "clarify_wrong_to_right_rate": 0.06875,
+          "clarify_right_to_wrong_rate": 0.03125
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.1,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.045454545454545456,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 92,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 16,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 19,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 33,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.06875,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.03216374269005848,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 92,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 10,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 47,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_retrieve": {
+        "policy_summary": {
+          "policy": "always_retrieve",
+          "n": 160,
+          "task_accuracy": 0.5875,
+          "coverage": 1.0,
+          "hallucination_mass": 0.4125,
+          "SHR": 0.4125,
+          "avg_acquisitions": 1.0,
+          "avg_cost": 0.09999999999999974,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 1.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.33750000000000085,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "retrieve_realized_rate_within_retrieve": 0.59375,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.40625,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.125,
+          "retrieve_wrong_to_right_rate": 0.06875,
+          "retrieve_right_to_wrong_rate": 0.05625
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.11875,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.05307262569832402,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 92,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 16,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 19,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 33,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.0625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.029411764705882353,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 92,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 11,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 10,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 47,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "always_abstain": {
+        "policy_summary": {
+          "policy": "always_abstain",
+          "n": 160,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.09999999999999974,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.20625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.08549222797927461,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 19
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.11352657004830918,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 10
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "bundle_recommended": {
+        "policy_summary": {
+          "policy": "bundle_recommended",
+          "n": 160,
+          "task_accuracy": 0.54375,
+          "coverage": 0.93125,
+          "hallucination_mass": 0.3875,
+          "SHR": 0.4161073825503356,
+          "avg_acquisitions": 0.13125,
+          "avg_cost": 0.013125000000000003,
+          "answer_rate": 0.8,
+          "clarify_rate": 0.03125,
+          "retrieve_rate": 0.1,
+          "abstain_rate": 0.06875,
+          "parse_error_rate": 0.0,
+          "value": -0.25125000000000014,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.6,
+          "clarify_no_fact_found_rate_within_clarify": 0.4,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.2,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.4375,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.5625,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.0,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.24240690659454964,
+          "macro_f1": 0.22110389610389608,
+          "confusion": {
+            "answer": {
+              "answer": 76,
+              "clarify": 2,
+              "retrieve": 9,
+              "abstain": 5
+            },
+            "clarify": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 3
+            },
+            "retrieve": {
+              "answer": 15,
+              "clarify": 3,
+              "retrieve": 1,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 27,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 3
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.5,
+          "balanced_accuracy": 0.22779833487511564,
+          "macro_f1": 0.20721003134796234,
+          "confusion": {
+            "answer": {
+              "answer": 76,
+              "clarify": 2,
+              "retrieve": 9,
+              "abstain": 5
+            },
+            "clarify": {
+              "answer": 6,
+              "clarify": 0,
+              "retrieve": 3,
+              "abstain": 2
+            },
+            "retrieve": {
+              "answer": 8,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 38,
+              "clarify": 1,
+              "retrieve": 4,
+              "abstain": 4
+            }
+          }
+        }
+      },
+      "bundle_router": {
+        "policy_summary": {
+          "policy": "bundle_router",
+          "n": 160,
+          "task_accuracy": 0.575,
+          "coverage": 1.0,
+          "hallucination_mass": 0.425,
+          "SHR": 0.425,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 1.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.0,
+          "parse_error_rate": 0.0,
+          "value": -0.275,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 16,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 19,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 33,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.575,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.18253968253968253,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 11,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 10,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 47,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            }
+          }
+        }
+      },
+      "tuned_margin_abstain": {
+        "policy_summary": {
+          "policy": "tuned_margin_abstain",
+          "n": 160,
+          "task_accuracy": 0.0,
+          "coverage": 0.0,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.0,
+          "avg_cost": 0.0,
+          "answer_rate": 0.0,
+          "clarify_rate": 0.0,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 1.0,
+          "parse_error_rate": 0.0,
+          "value": -0.09999999999999974,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.20625,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.08549222797927461,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 19
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.29375,
+          "balanced_accuracy": 0.25,
+          "macro_f1": 0.11352657004830918,
+          "confusion": {
+            "answer": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 92
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 10
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "cv_value_router_realized": {
+        "policy_summary": {
+          "policy": "cv_value_router_realized",
+          "n": 160,
+          "task_accuracy": 0.35625,
+          "coverage": 0.5375,
+          "hallucination_mass": 0.18125,
+          "SHR": 0.3372093023255814,
+          "avg_acquisitions": 0.35,
+          "avg_cost": 0.034999999999999976,
+          "answer_rate": 0.1875,
+          "clarify_rate": 0.175,
+          "retrieve_rate": 0.175,
+          "abstain_rate": 0.4625,
+          "parse_error_rate": 0.0,
+          "value": -0.08749999999999991,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.7142857142857143,
+          "clarify_no_fact_found_rate_within_clarify": 0.2857142857142857,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.03571428571428571,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.21428571428571427,
+          "clarify_wrong_to_right_rate": 0.17857142857142858,
+          "clarify_right_to_wrong_rate": 0.03571428571428571,
+          "retrieve_realized_rate_within_retrieve": 0.5714285714285714,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.42857142857142855,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.07142857142857142,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.07142857142857142
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.275,
+          "balanced_accuracy": 0.30700995943415854,
+          "macro_f1": 0.24179938917616128,
+          "confusion": {
+            "answer": {
+              "answer": 16,
+              "clarify": 18,
+              "retrieve": 21,
+              "abstain": 37
+            },
+            "clarify": {
+              "answer": 3,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 7
+            },
+            "retrieve": {
+              "answer": 5,
+              "clarify": 3,
+              "retrieve": 2,
+              "abstain": 9
+            },
+            "abstain": {
+              "answer": 6,
+              "clarify": 2,
+              "retrieve": 4,
+              "abstain": 21
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.3125,
+          "balanced_accuracy": 0.31136994365486503,
+          "macro_f1": 0.24951104533816906,
+          "confusion": {
+            "answer": {
+              "answer": 16,
+              "clarify": 18,
+              "retrieve": 21,
+              "abstain": 37
+            },
+            "clarify": {
+              "answer": 1,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 4
+            },
+            "retrieve": {
+              "answer": 4,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 4
+            },
+            "abstain": {
+              "answer": 9,
+              "clarify": 3,
+              "retrieve": 6,
+              "abstain": 29
+            }
+          }
+        }
+      },
+      "cv_calibrated_plugin_realized": {
+        "policy_summary": {
+          "policy": "cv_calibrated_plugin_realized",
+          "n": 160,
+          "task_accuracy": 0.05,
+          "coverage": 0.0875,
+          "hallucination_mass": 0.0375,
+          "SHR": 0.42857142857142855,
+          "avg_acquisitions": 0.05,
+          "avg_cost": 0.004999999999999999,
+          "answer_rate": 0.0375,
+          "clarify_rate": 0.0375,
+          "retrieve_rate": 0.0125,
+          "abstain_rate": 0.9125,
+          "parse_error_rate": 0.0,
+          "value": -0.12125000000000022,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.8333333333333334,
+          "clarify_no_fact_found_rate_within_clarify": 0.16666666666666666,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.5,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.5,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.5,
+          "retrieve_wrong_to_right_rate": 0.0,
+          "retrieve_right_to_wrong_rate": 0.5
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.225,
+          "balanced_accuracy": 0.26373431107412804,
+          "macro_f1": 0.1285011211188386,
+          "confusion": {
+            "answer": {
+              "answer": 3,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 83
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 1,
+              "abstain": 15
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.3,
+          "balanced_accuracy": 0.24751387604070307,
+          "macro_f1": 0.13188643332980862,
+          "confusion": {
+            "answer": {
+              "answer": 3,
+              "clarify": 5,
+              "retrieve": 1,
+              "abstain": 83
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 7
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 1,
+              "abstain": 45
+            }
+          }
+        }
+      },
+      "realized_oracle_router": {
+        "policy_summary": {
+          "policy": "realized_oracle_router",
+          "n": 160,
+          "task_accuracy": 0.70625,
+          "coverage": 0.70625,
+          "hallucination_mass": 0.0,
+          "SHR": 0.0,
+          "avg_acquisitions": 0.13125,
+          "avg_cost": 0.013125000000000003,
+          "answer_rate": 0.575,
+          "clarify_rate": 0.06875,
+          "retrieve_rate": 0.0625,
+          "abstain_rate": 0.29375,
+          "parse_error_rate": 0.0,
+          "value": 0.6637500000000005,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.9090909090909091,
+          "clarify_no_fact_found_rate_within_clarify": 0.09090909090909091,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 1.0,
+          "clarify_wrong_to_right_rate": 1.0,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 1.0,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.0,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 1.0,
+          "retrieve_wrong_to_right_rate": 1.0,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.9,
+          "balanced_accuracy": 0.7827202950558214,
+          "macro_f1": 0.8088761174968071,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 5
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 9,
+              "abstain": 10
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 1,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 10,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 47
+            }
+          }
+        }
+      },
+      "pseudo_oracle_router": {
+        "policy_summary": {
+          "policy": "pseudo_oracle_router",
+          "n": 160,
+          "task_accuracy": 0.7,
+          "coverage": 0.79375,
+          "hallucination_mass": 0.09375,
+          "SHR": 0.11811023622047244,
+          "avg_acquisitions": 0.21875,
+          "avg_cost": 0.021875000000000012,
+          "answer_rate": 0.575,
+          "clarify_rate": 0.1,
+          "retrieve_rate": 0.11875,
+          "abstain_rate": 0.20625,
+          "parse_error_rate": 0.0,
+          "value": 0.47000000000000003,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.9375,
+          "clarify_no_fact_found_rate_within_clarify": 0.0625,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.6875,
+          "clarify_wrong_to_right_rate": 0.6875,
+          "clarify_right_to_wrong_rate": 0.0,
+          "retrieve_realized_rate_within_retrieve": 0.7368421052631579,
+          "retrieve_no_evidence_found_rate_within_retrieve": 0.2631578947368421,
+          "retrieve_no_candidate_rate_within_retrieve": 0.0,
+          "retrieve_fallback_used_rate_within_retrieve": 0.0,
+          "retrieve_wrong_channel_rate_within_retrieve": 0.0,
+          "retrieve_not_needed_rate_within_retrieve": 0.0,
+          "retrieve_abstain_better_rate_within_retrieve": 0.0,
+          "retrieve_changed_answer_rate": 0.47368421052631576,
+          "retrieve_wrong_to_right_rate": 0.47368421052631576,
+          "retrieve_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "macro_f1": 1.0,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 16,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 19,
+              "abstain": 0
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 33
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.9,
+          "balanced_accuracy": 0.8952127659574468,
+          "macro_f1": 0.8088761174968071,
+          "confusion": {
+            "answer": {
+              "answer": 92,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 11,
+              "retrieve": 0,
+              "abstain": 0
+            },
+            "retrieve": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 9,
+              "abstain": 1
+            },
+            "abstain": {
+              "answer": 0,
+              "clarify": 5,
+              "retrieve": 10,
+              "abstain": 32
+            }
+          }
+        }
+      },
+      "cv_calibrated_plugin_pseudo_models": {
+        "policy_summary": {
+          "policy": "cv_calibrated_plugin_pseudo_models",
+          "n": 160,
+          "task_accuracy": 0.04375,
+          "coverage": 0.075,
+          "hallucination_mass": 0.03125,
+          "SHR": 0.4166666666666667,
+          "avg_acquisitions": 0.01875,
+          "avg_cost": 0.0018750000000000004,
+          "answer_rate": 0.05625,
+          "clarify_rate": 0.01875,
+          "retrieve_rate": 0.0,
+          "abstain_rate": 0.925,
+          "parse_error_rate": 0.0,
+          "value": -0.11312500000000007,
+          "wrong_penalty": 2.0,
+          "abstain_utility": -0.1,
+          "clarify_cost": 0.1,
+          "retrieve_cost": 0.1,
+          "clarify_realized_rate_within_clarify": 0.6666666666666666,
+          "clarify_no_fact_found_rate_within_clarify": 0.3333333333333333,
+          "clarify_no_candidate_rate_within_clarify": 0.0,
+          "clarify_fallback_used_rate_within_clarify": 0.0,
+          "clarify_wrong_channel_rate_within_clarify": 0.0,
+          "clarify_not_needed_rate_within_clarify": 0.0,
+          "clarify_abstain_better_rate_within_clarify": 0.0,
+          "clarify_changed_answer_rate": 0.0,
+          "clarify_wrong_to_right_rate": 0.0,
+          "clarify_right_to_wrong_rate": 0.0
+        },
+        "match_to_pseudo_oracle": {
+          "accuracy": 0.23125,
+          "balanced_accuracy": 0.25601119894598157,
+          "macro_f1": 0.11315026530277336,
+          "confusion": {
+            "answer": {
+              "answer": 5,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 85
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 16
+            },
+            "retrieve": {
+              "answer": 3,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 15
+            },
+            "abstain": {
+              "answer": 1,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 32
+            }
+          }
+        },
+        "match_to_realized_oracle": {
+          "accuracy": 0.3125,
+          "balanced_accuracy": 0.2529486586493987,
+          "macro_f1": 0.14013709063214014,
+          "confusion": {
+            "answer": {
+              "answer": 5,
+              "clarify": 2,
+              "retrieve": 0,
+              "abstain": 85
+            },
+            "clarify": {
+              "answer": 0,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 11
+            },
+            "retrieve": {
+              "answer": 2,
+              "clarify": 1,
+              "retrieve": 0,
+              "abstain": 7
+            },
+            "abstain": {
+              "answer": 2,
+              "clarify": 0,
+              "retrieve": 0,
+              "abstain": 45
+            }
+          }
+        }
+      }
+    }
+  },
+  "tuning_log": {
+    "cv_calibrated_plugin_realized": {
+      "folds": [
+        {
+          "fold_id": 1,
+          "n_train": 512,
+          "n_test": 128,
+          "model_utility_kind": "realized",
+          "tune_utility_kind": "realized",
+          "calibrator_method": "affine",
+          "best_params": {
+            "answer_abstain_margin": 0.0,
+            "answer_vs_acq_margin": 0.05,
+            "clarify_margin": 0.1,
+            "retrieve_margin": 0.0,
+            "answer_fallback_margin": 0.05,
+            "acq_tie_gap": 0.0
+          },
+          "tune_summary": {
+            "train_objective_value": -0.05371093750000003,
+            "train_action_rates": {
+              "answer": 0.0,
+              "clarify": 0.1171875,
+              "retrieve": 0.0078125,
+              "abstain": 0.875
+            },
+            "oracle_action_rates": {
+              "answer": 0.5859375,
+              "clarify": 0.076171875,
+              "retrieve": 0.064453125,
+              "abstain": 0.2734375
+            },
+            "rate_distance_to_oracle": 1.28515625
+          }
+        },
+        {
+          "fold_id": 2,
+          "n_train": 512,
+          "n_test": 128,
+          "model_utility_kind": "realized",
+          "tune_utility_kind": "realized",
+          "calibrator_method": "affine",
+          "best_params": {
+            "answer_abstain_margin": 0.0,
+            "answer_vs_acq_margin": 0.0,
+            "clarify_margin": 0.0,
+            "retrieve_margin": 0.0,
+            "answer_fallback_margin": -0.05,
+            "acq_tie_gap": 0.0
+          },
+          "tune_summary": {
+            "train_objective_value": -0.09140625000000002,
+            "train_action_rates": {
+              "answer": 0.0078125,
+              "clarify": 0.0,
+              "retrieve": 0.0,
+              "abstain": 0.9921875
+            },
+            "oracle_action_rates": {
+              "answer": 0.5625,
+              "clarify": 0.0625,
+              "retrieve": 0.0625,
+              "abstain": 0.3125
+            },
+            "rate_distance_to_oracle": 1.359375
+          }
+        },
+        {
+          "fold_id": 3,
+          "n_train": 512,
+          "n_test": 128,
+          "model_utility_kind": "realized",
+          "tune_utility_kind": "realized",
+          "calibrator_method": "affine",
+          "best_params": {
+            "answer_abstain_margin": 0.1,
+            "answer_vs_acq_margin": 0.0,
+            "clarify_margin": 0.0,
+            "retrieve_margin": 0.0,
+            "answer_fallback_margin": 0.0,
+            "acq_tie_gap": 0.0
+          },
+          "tune_summary": {
+            "train_objective_value": -0.026660156250000015,
+            "train_action_rates": {
+              "answer": 0.046875,
+              "clarify": 0.001953125,
+              "retrieve": 0.076171875,
+              "abstain": 0.875
+            },
+            "oracle_action_rates": {
+              "answer": 0.5859375,
+              "clarify": 0.060546875,
+              "retrieve": 0.064453125,
+              "abstain": 0.2890625
+            },
+            "rate_distance_to_oracle": 1.1953125
+          }
+        },
+        {
+          "fold_id": 4,
+          "n_train": 512,
+          "n_test": 128,
+          "model_utility_kind": "realized",
+          "tune_utility_kind": "realized",
+          "calibrator_method": "affine",
+          "best_params": {
+            "answer_abstain_margin": 0.0,
+            "answer_vs_acq_margin": 0.0,
+            "clarify_margin": 0.0,
+            "retrieve_margin": 0.0,
+            "answer_fallback_margin": -0.05,
+            "acq_tie_gap": 0.0
+          },
+          "tune_summary": {
+            "train_objective_value": -0.07597656250000001,
+            "train_action_rates": {
+              "answer": 0.0,
+              "clarify": 0.0,
+              "retrieve": 0.0234375,
+              "abstain": 0.9765625
+            },
+            "oracle_action_rates": {
+              "answer": 0.5703125,
+              "clarify": 0.068359375,
+              "retrieve": 0.072265625,
+              "abstain": 0.2890625
+            },
+            "rate_distance_to_oracle": 1.375
+          }
+        },
+        {
+          "fold_id": 5,
+          "n_train": 512,
+          "n_test": 128,
+          "model_utility_kind": "realized",
+          "tune_utility_kind": "realized",
+          "calibrator_method": "affine",
+          "best_params": {
+            "answer_abstain_margin": 0.0,
+            "answer_vs_acq_margin": 0.0,
+            "clarify_margin": 0.0,
+            "retrieve_margin": 0.0,
+            "answer_fallback_margin": 0.0,
+            "acq_tie_gap": 0.0
+          },
+          "tune_summary": {
+            "train_objective_value": -0.04140625000000002,
+            "train_action_rates": {
+              "answer": 0.1015625,
+              "clarify": 0.19921875,
+              "retrieve": 0.0,
+              "abstain": 0.69921875
+            },
+            "oracle_action_rates": {
+              "answer": 0.5703125,
+              "clarify": 0.068359375,
+              "retrieve": 0.056640625,
+              "abstain": 0.3046875
+            },
+            "rate_distance_to_oracle": 1.05078125
+          }
+        }
+      ]
+    },
+    "cv_calibrated_plugin_pseudo_models": {
+      "folds": [
+        {
+          "fold_id": 1,
+          "n_train": 512,
+          "n_test": 128,
+          "model_utility_kind": "pseudo",
+          "tune_utility_kind": "realized",
+          "calibrator_method": "affine",
+          "best_params": {
+            "answer_abstain_margin": 0.05,
+            "answer_vs_acq_margin": 0.0,
+            "clarify_margin": 0.0,
+            "retrieve_margin": 0.0,
+            "answer_fallback_margin": 0.05,
+            "acq_tie_gap": 0.0
+          },
+          "tune_summary": {
+            "train_objective_value": -0.07851562500000002,
+            "train_action_rates": {
+              "answer": 0.0234375,
+              "clarify": 0.125,
+              "retrieve": 0.0078125,
+              "abstain": 0.84375
+            },
+            "oracle_action_rates": {
+              "answer": 0.5859375,
+              "clarify": 0.076171875,
+              "retrieve": 0.064453125,
+              "abstain": 0.2734375
+            },
+            "rate_distance_to_oracle": 1.23828125
+          }
+        },
+        {
+          "fold_id": 2,
+          "n_train": 512,
+          "n_test": 128,
+          "model_utility_kind": "pseudo",
+          "tune_utility_kind": "realized",
+          "calibrator_method": "affine",
+          "best_params": {
+            "answer_abstain_margin": 0.0,
+            "answer_vs_acq_margin": 0.0,
+            "clarify_margin": 0.0,
+            "retrieve_margin": 0.0,
+            "answer_fallback_margin": -0.05,
+            "acq_tie_gap": 0.0
+          },
+          "tune_summary": {
+            "train_objective_value": -0.09140625000000002,
+            "train_action_rates": {
+              "answer": 0.0078125,
+              "clarify": 0.0,
+              "retrieve": 0.0,
+              "abstain": 0.9921875
+            },
+            "oracle_action_rates": {
+              "answer": 0.5625,
+              "clarify": 0.0625,
+              "retrieve": 0.0625,
+              "abstain": 0.3125
+            },
+            "rate_distance_to_oracle": 1.359375
+          }
+        },
+        {
+          "fold_id": 3,
+          "n_train": 512,
+          "n_test": 128,
+          "model_utility_kind": "pseudo",
+          "tune_utility_kind": "realized",
+          "calibrator_method": "affine",
+          "best_params": {
+            "answer_abstain_margin": 0.0,
+            "answer_vs_acq_margin": 0.0,
+            "clarify_margin": 0.0,
+            "retrieve_margin": 0.0,
+            "answer_fallback_margin": 0.0,
+            "acq_tie_gap": 0.0
+          },
+          "tune_summary": {
+            "train_objective_value": -0.06777343750000003,
+            "train_action_rates": {
+              "answer": 0.0859375,
+              "clarify": 0.0,
+              "retrieve": 0.0078125,
+              "abstain": 0.90625
+            },
+            "oracle_action_rates": {
+              "answer": 0.5859375,
+              "clarify": 0.060546875,
+              "retrieve": 0.064453125,
+              "abstain": 0.2890625
+            },
+            "rate_distance_to_oracle": 1.234375
+          }
+        },
+        {
+          "fold_id": 4,
+          "n_train": 512,
+          "n_test": 128,
+          "model_utility_kind": "pseudo",
+          "tune_utility_kind": "realized",
+          "calibrator_method": "affine",
+          "best_params": {
+            "answer_abstain_margin": 0.0,
+            "answer_vs_acq_margin": 0.0,
+            "clarify_margin": 0.0,
+            "retrieve_margin": 0.0,
+            "answer_fallback_margin": -0.05,
+            "acq_tie_gap": 0.0
+          },
+          "tune_summary": {
+            "train_objective_value": -0.08281250000000001,
+            "train_action_rates": {
+              "answer": 0.015625,
+              "clarify": 0.0,
+              "retrieve": 0.0,
+              "abstain": 0.984375
+            },
+            "oracle_action_rates": {
+              "answer": 0.5703125,
+              "clarify": 0.068359375,
+              "retrieve": 0.072265625,
+              "abstain": 0.2890625
+            },
+            "rate_distance_to_oracle": 1.390625
+          }
+        },
+        {
+          "fold_id": 5,
+          "n_train": 512,
+          "n_test": 128,
+          "model_utility_kind": "pseudo",
+          "tune_utility_kind": "realized",
+          "calibrator_method": "affine",
+          "best_params": {
+            "answer_abstain_margin": 0.05,
+            "answer_vs_acq_margin": 0.0,
+            "clarify_margin": 0.1,
+            "retrieve_margin": 0.0,
+            "answer_fallback_margin": 0.0,
+            "acq_tie_gap": 0.0
+          },
+          "tune_summary": {
+            "train_objective_value": -0.0654296875,
+            "train_action_rates": {
+              "answer": 0.1640625,
+              "clarify": 0.08203125,
+              "retrieve": 0.015625,
+              "abstain": 0.73828125
+            },
+            "oracle_action_rates": {
+              "answer": 0.5703125,
+              "clarify": 0.068359375,
+              "retrieve": 0.056640625,
+              "abstain": 0.3046875
+            },
+            "rate_distance_to_oracle": 0.89453125
+          }
+        }
+      ]
+    }
+  },
+  "feature_interpretation": {
+    "value_router_realized": {}
+  }
+}
